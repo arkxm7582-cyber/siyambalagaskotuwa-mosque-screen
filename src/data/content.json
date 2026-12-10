@@ -1,0 +1,196 @@
+{
+ "adhkar": [
+  {
+   "id": "a1",
+   "title": "Seek forgiveness",
+   "arabic": "أَسْتَغْفِرُ اللّٰهَ",
+   "meaning": "I ask Allah for forgiveness.",
+   "count": "3 times",
+   "source": "Hisn al-Muslim 66; Muslim",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Peace",
+   "arabic": "اللّٰهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+   "meaning": "O Allah, You are Peace and from You comes peace. Blessed are You, Owner of Majesty and Honour.",
+   "count": "Once",
+   "source": "Hisn al-Muslim 66; Muslim",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Help me to remember You",
+   "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+   "meaning": "O Allah, help me to remember You, to thank You and to worship You well.",
+   "count": "Once",
+   "source": "Abu Dawud 1522",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Tasbih",
+   "arabic": "سُبْحَانَ اللّٰهِ ، الْحَمْدُ لِلّٰهِ ، اللّٰهُ أَكْبَرُ",
+   "meaning": "Glory be to Allah. All praise is for Allah. Allah is the Greatest.",
+   "count": "33 times each",
+   "source": "Hisn al-Muslim 69; Muslim",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "Complete the hundred",
+   "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+   "meaning": "There is no god but Allah, alone, without partner. His is the kingdom and the praise, and He has power over all things.",
+   "count": "Once",
+   "source": "Hisn al-Muslim 69; Muslim",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a6",
+   "title": "Ayat al-Kursi",
+   "arabic": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+   "meaning": "Allah, the Ever-Living, the Sustainer of all. Nothing escapes His knowledge, and guarding the heavens and the earth does not tire Him.",
+   "count": "Once",
+   "source": "Quran 2:255; Hisn al-Muslim 71",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a7",
+   "title": "Surah Al-Ikhlas",
+   "arabic": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ۝ قُلۡ هُوَ ٱللَّهُ أَحَدٌ ۝ ٱللَّهُ ٱلصَّمَدُ ۝ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ۝ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+   "meaning": "Allah is One. He needs none and all need Him. He has no child and no parent, and nothing is like Him.",
+   "count": "Fajr and Maghrib: 3 times",
+   "source": "Quran 112; Hisn al-Muslim 70",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a8",
+   "title": "Surah Al-Falaq",
+   "arabic": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ۝ قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+   "meaning": "I seek protection with the Lord of daybreak from the harm in His creation.",
+   "count": "Fajr and Maghrib: 3 times",
+   "source": "Quran 113; Hisn al-Muslim 70",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a9",
+   "title": "Surah An-Nas",
+   "arabic": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ۝ قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝ مَلِكِ ٱلنَّاسِ ۝ إِلَٰهِ ٱلنَّاسِ ۝ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ۝ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+   "meaning": "I seek protection with the Lord of mankind from the whisperer who whispers into hearts.",
+   "count": "Fajr and Maghrib: 3 times",
+   "source": "Quran 114; Hisn al-Muslim 70",
+   "after": [
+    "fajr",
+    "dhuhr",
+    "asr",
+    "maghrib",
+    "isha",
+    "jumuah"
+   ]
+  },
+  {
+   "id": "a10",
+   "title": "After Fajr",
+   "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نافِعاً وَرِزْقاً طَيِّباً وَعَمَلاً مُتَقَبَّلاً",
+   "meaning": "O Allah, I ask You for useful knowledge, good provision and accepted deeds.",
+   "count": "Once",
+   "source": "Hisn al-Muslim 73; Ibn Majah 925",
+   "after": [
+    "fajr"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "kind": "Quran",
+   "text": "Hearts find rest in the remembrance of Allah.",
+   "arabic": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+   "source": "Quran 13:28"
+  },
+  {
+   "id": "c2",
+   "kind": "Hadith",
+   "text": "The best of you are those who learn the Quran and teach it.",
+   "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+   "source": "Sahih al-Bukhari 5027"
+  },
+  {
+   "id": "c3",
+   "kind": "Quran",
+   "text": "Remember Me and I will remember you. Be thankful to Me and do not be ungrateful.",
+   "arabic": "فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ",
+   "source": "Quran 2:152"
+  },
+  {
+   "id": "c4",
+   "kind": "Hadith",
+   "text": "Purity is half of faith.",
+   "arabic": "الطُّهُورُ شَطْرُ الإِيمَانِ",
+   "source": "Sahih Muslim 223"
+  },
+  {
+   "id": "c5",
+   "kind": "Reminder",
+   "text": "Please keep the mosque clean and switch your phone to silent.",
+   "arabic": "",
+   "source": ""
+  }
+ ]
+}
